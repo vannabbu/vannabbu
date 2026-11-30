@@ -157,8 +157,7 @@ Microservice architecture with Spring Cloud: service discovery, API gateway, cen
 </p>
 
 <p align="center">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vannabbu&theme=github_dark" alt="Top languages by repository"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vannabbu&theme=github_dark" alt="Top languages by commit"/>
+<img height="260" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vannabbu&layout=donut&langs_count=8&exclude_repo=14_SR_Nam_Vanna_Build_Safe_Agent,14_SR_Nam_Vanna,MBTI_Test_Find_Work,14_Nam_Vanna_demo_RAG_Fundamentals-&hide=cython,c,c%2B%2B,cmake,swift,objective-c,kotlin,dockerfile,shell&title_color=e6edf3&text_color=8b949e&bg_color=0d1117&border_color=30363d&border_radius=10&card_width=360&custom_title=Top%20Languages" alt="Top languages"/>
 </p>
 
 <p align="center">
