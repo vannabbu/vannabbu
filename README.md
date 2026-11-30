@@ -148,14 +148,28 @@ Microservice architecture with Spring Cloud: service discovery, API gateway, cen
 ## GitHub Analytics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vannabbu&show_icons=true&hide_border=false&border_radius=10&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=60a5fa&border_color=30363d&ring_color=3b82f6" alt="Nam Vanna's GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vannabbu&layout=compact&langs_count=8&exclude_repo=14_SR_Nam_Vanna_Build_Safe_Agent,14_SR_Nam_Vanna,MBTI_Test_Find_Work,14_Nam_Vanna_demo_RAG_Fundamentals-&hide=cython,c,c%2B%2B,cmake,swift,objective-c,kotlin&hide_border=false&border_radius=10&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=30363d" alt="Most used languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vannabbu&theme=github_dark" alt="Profile summary and contribution history" width="100%"/>
+</p>
+
+<p align="center">
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=vannabbu&show_icons=true&hide_border=false&border_radius=10&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=60a5fa&border_color=30363d&ring_color=3b82f6" alt="GitHub statistics"/>
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vannabbu&theme=github_dark&utcOffset=7" alt="Commits by hour of day (UTC+7)"/>
+</p>
+
+<p align="center">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vannabbu&theme=github_dark" alt="Top languages by repository"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vannabbu&theme=github_dark" alt="Top languages by commit"/>
 </p>
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=vannabbu&background=0d1117&border=30363d&stroke=30363d&ring=3b82f6&fire=60a5fa&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=93c5fd&sideLabels=8b949e&dates=6e7681&border_radius=10" alt="GitHub contribution streak"/>
 </p>
 
+### Achievements
+
+<p align="center">
+<img src="https://github-trophies.vercel.app/?username=vannabbu&theme=darkhub&column=6&row=1&margin-w=8" alt="GitHub trophies" width="100%"/>
+</p>
 
 <br/>
 
