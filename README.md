@@ -148,8 +148,8 @@ Microservice architecture with Spring Cloud: service discovery, API gateway, cen
 ## GitHub Analytics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vannabbu&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&border_radius=10&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=60a5fa&border_color=30363d&ring_color=3b82f6" alt="Nam Vanna's GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vannabbu&layout=compact&langs_count=8&hide_border=false&border_radius=10&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=30363d" alt="Most used languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vannabbu&show_icons=true&hide_border=false&border_radius=10&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=60a5fa&border_color=30363d&ring_color=3b82f6" alt="Nam Vanna's GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vannabbu&layout=compact&langs_count=8&exclude_repo=14_SR_Nam_Vanna_Build_Safe_Agent,14_SR_Nam_Vanna,MBTI_Test_Find_Work,14_Nam_Vanna_demo_RAG_Fundamentals-&hide=cython,c,c%2B%2B,cmake,swift,objective-c,kotlin&hide_border=false&border_radius=10&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&border_color=30363d" alt="Most used languages"/>
 </p>
 
 <p align="center">
@@ -157,7 +157,7 @@ Microservice architecture with Spring Cloud: service discovery, API gateway, cen
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vannabbu&bg_color=0d1117&color=8b949e&line=3b82f6&point=e6edf3&area=true&area_color=1e3a8a&title_color=e6edf3&hide_border=false&border_color=30363d&radius=10" alt="Contribution activity graph" width="100%"/>
+<img src="https://ghchart.rshah.org/3b82f6/vannabbu" alt="Contribution activity calendar" width="100%"/>
 </p>
 
 <br/>
