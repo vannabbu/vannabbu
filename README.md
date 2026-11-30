@@ -156,9 +156,6 @@ Microservice architecture with Spring Cloud: service discovery, API gateway, cen
 <img src="https://streak-stats.demolab.com?user=vannabbu&background=0d1117&border=30363d&stroke=30363d&ring=3b82f6&fire=60a5fa&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=93c5fd&sideLabels=8b949e&dates=6e7681&border_radius=10" alt="GitHub contribution streak"/>
 </p>
 
-<p align="center">
-<img src="https://ghchart.rshah.org/3b82f6/vannabbu" alt="Contribution activity calendar" width="100%"/>
-</p>
 
 <br/>
 
